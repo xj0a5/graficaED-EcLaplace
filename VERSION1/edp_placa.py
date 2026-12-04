@@ -35,7 +35,7 @@ def termino_n(n: int, x, y):
 def T_acumulada(x, y, k_impares: int):
   total = (2.0 - y) / 4.0
   for n in impares_primeros(k_impares):
-    total = total + termino_n(n, x, y)
+    total = total - termino_n(n, x, y)
   return total
 
 
